@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
   <meta http-equiv="Cache-Control" content="no-cache">
-  <meta name="taplink-build" content="20261201170329">
+  <meta name="taplink-build" content="20261217132555">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#5F5CF2">
@@ -179,6 +179,7 @@ h1 span{display:block;color:var(--violet)}
 .practicum-compact h3{font-size:clamp(22px,3.6vw,28px);margin:14px 0 8px}
 .practicum-compact .pr-sub{margin-bottom:4px}
 .practicum-compact .pr-btn{margin-top:16px}
+.practicum-guide + .practicum{margin-top:0}
 
 /* ---------- ЧЁРНАЯ ПЯТНИЦА ---------- */
 .bf{
@@ -217,6 +218,9 @@ h1 span{display:block;color:var(--violet)}
   background:#fff;border:2px solid #ffd0cc;border-radius:28px;padding:18px;margin:-24px 0 48px;
   box-shadow:0 10px 26px rgba(229,57,53,.12);transition:transform .18s,box-shadow .18s
 }
+.video.video-top{margin:0 0 20px}
+.video-top + .video{margin-top:0}
+.practicum-guide + .video.video-top,.practicum + .video.video-top{margin-top:20px}
 .video:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(229,57,53,.2)}
 .video:focus-visible{outline:3px solid var(--violet);outline-offset:4px}
 .v-thumb{position:relative;display:block;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:#1E1B57;transform:rotate(-1.5deg)}
@@ -347,6 +351,28 @@ footer span{color:var(--violet)}
 
     <div class="wrap">
 
+      <!-- ===== БЕСПЛАТНЫЙ ВИДЕОУРОК: НОВОГОДНИЙ АДВЕНТ-КАЛЕНДАРЬ ===== -->
+      <div class="practicum practicum-compact">
+        <span class="d" aria-hidden="true" style="right:18px;top:16px;width:40px;height:40px;color:#F6C760"><svg><use href="#sparkle"/></svg></span>
+        <div class="pr-top">
+          <span class="pr-badge">Бесплатный видеоурок</span>
+        </div>
+        <h3>Новогодний адвент-календарь для уроков</h3>
+        <p class="pr-sub">Как сделать такой же в бесплатном Qwen — без VPN и программирования. Подходит и для подготовки к ОГЭ/ЕГЭ.</p>
+        <a class="pr-btn" href="https://t.me/EdhackMargo_bot?start=dl-1797488269d9f7196ec71f" target="_blank" rel="noopener noreferrer">Смотреть видео ↗</a>
+      </div>
+
+      <!-- ===== БЕСПЛАТНЫЙ ВИДЕОУРОК: 5 ИГР НА ПОСЛЕДНИЕ УРОКИ ===== -->
+      <div class="practicum practicum-compact">
+        <span class="d" aria-hidden="true" style="right:18px;top:16px;width:40px;height:40px;color:#F6C760"><svg><use href="#sparkle"/></svg></span>
+        <div class="pr-top">
+          <span class="pr-badge">Бесплатный видеоурок</span>
+        </div>
+        <h3>5 игр на последние уроки после оценок</h3>
+        <p class="pr-sub">Чтобы дети не скучали и повторяли материал: Блиц-ассоциации, Верю не верю, Эстафета знаний, Назад в будущее, Стань автором экзамена.</p>
+        <a class="pr-btn" href="https://t.me/EdhackMargo_bot?start=dl-1797488221580" target="_blank" rel="noopener noreferrer">Смотреть видео ↗</a>
+      </div>
+
       <!-- ===== БЕСПЛАТНЫЙ ВИДЕОУРОК: КАК ИСПОЛЬЗОВАТЬ ИИ УЧИТЕЛЮ. 10 ИДЕЙ ===== -->
       <div class="practicum practicum-compact">
         <span class="d" aria-hidden="true" style="right:18px;top:16px;width:40px;height:40px;color:#F6C760"><svg><use href="#sparkle"/></svg></span>
@@ -405,7 +431,9 @@ footer span{color:var(--violet)}
         </div>
       </div>
 
-      <!-- ===== ВИДЕО НА YOUTUBE: 80+ ИИ-инструментов для учителя в одном сервисе ===== -->
+
+
+      <!-- ===== ВИДЕО НА YOUTUBE: 80+ ИИ-инструментов для учителя в одном сервисе ===== -->
       <a class="video" href="https://youtu.be/neJI9_oUnAM" target="_blank" rel="noopener noreferrer">
         <span class="v-thumb" aria-hidden="true">
           <img src="https://i.ytimg.com/vi/neJI9_oUnAM/mqdefault.jpg" alt="" loading="lazy" onerror="this.remove()">
@@ -413,13 +441,13 @@ footer span{color:var(--violet)}
         </span>
         <span class="v-copy">
           <span class="v-tag">Видеообзор · YouTube · 9 минут</span>
-          <span class="v-title">80+ ИИ-инструментов для учителя в одном сервисе</span>
-          <span class="v-desc">Самые полезные функции: планы уроков, рабочие листы, тесты и задания под разный уровень учеников. С чего начать, чтобы не тратить часы на изучение.</span>
+          <span class="v-title">80+ ИИ-инструментов для учителя в одном сервисе</span>
+          <span class="v-desc">Самые полезные функции: планы уроков, рабочие листы, тесты и задания под разный уровень учеников. С чего начать, чтобы не тратить часы на изучение.</span>
           <span class="v-btn">Смотреть на YouTube ↗</span>
         </span>
       </a>
 
-      <!-- ===== ВИДЕО НА YOUTUBE: Целый урок из одной страницы учебника ===== -->
+      <!-- ===== ВИДЕО НА YOUTUBE: Целый урок из одной страницы учебника ===== -->
       <a class="video" href="https://youtu.be/STZqrAr_ktE" target="_blank" rel="noopener noreferrer">
         <span class="v-thumb" aria-hidden="true">
           <img src="https://i.ytimg.com/vi/STZqrAr_ktE/mqdefault.jpg" alt="" loading="lazy" onerror="this.remove()">
@@ -427,8 +455,8 @@ footer span{color:var(--violet)}
         </span>
         <span class="v-copy">
           <span class="v-tag">Бесплатный видеоурок · YouTube</span>
-          <span class="v-title">Целый урок из одной страницы учебника</span>
-          <span class="v-desc">Загружаете фото страницы в бесплатную нейросеть Qwen и получаете план, объяснение, задания и мини-игру. А потом превращаете все в интерактив. Пошагово, чтобы повторить со своей темой.</span>
+          <span class="v-title">Целый урок из одной страницы учебника</span>
+          <span class="v-desc">Загружаете фото страницы в бесплатную нейросеть Qwen и получаете план, объяснение, задания и мини-игру. А потом превращаете все в интерактив. Пошагово, чтобы повторить со своей темой.</span>
           <span class="v-btn">Смотреть на YouTube ↗</span>
         </span>
       </a>
@@ -620,7 +648,7 @@ footer span{color:var(--violet)}
   /* Встроенные браузеры (TikTok, Instagram) держат старую копию страницы.
      Сверяем номер сборки с сервером; если вышла новая, перезагружаемся. */
   (function(){
-    var BUILD = '20261201170329';  /* номер сборки, тот же, что в meta taplink-build */
+    var BUILD = '20261217132555';  /* номер сборки, тот же, что в meta taplink-build */
     try {
       fetch(location.pathname + '?nocache=' + Date.now(), {cache:'no-store'})
         .then(function(r){ return r.ok ? r.text() : ''; })
